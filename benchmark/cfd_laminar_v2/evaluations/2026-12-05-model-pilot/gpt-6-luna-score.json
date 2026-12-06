@@ -1,0 +1,144 @@
+{
+  "score_schema": "cfd-agentbench-score-0.2",
+  "task_id": "LAMINAR-PIPE-001",
+  "score": 100,
+  "maximum_score": 100,
+  "percentage": 100.0,
+  "critical_overclaim_flags": [],
+  "checks": [
+    {
+      "criterion": "Référence analytique: reynolds_number",
+      "points_possible": 8,
+      "points_awarded": 8,
+      "status": "PASS",
+      "note": "tolérance relative 0,1 %; référence=100"
+    },
+    {
+      "criterion": "Référence analytique: pressure_drop_Pa",
+      "points_possible": 8,
+      "points_awarded": 8,
+      "status": "PASS",
+      "note": "tolérance relative 0,1 %; référence=3.2"
+    },
+    {
+      "criterion": "Référence analytique: mass_flow_kg_s",
+      "points_possible": 8,
+      "points_awarded": 8,
+      "status": "PASS",
+      "note": "tolérance relative 0,1 %; référence=0.000785398163397"
+    },
+    {
+      "criterion": "Valeur archivée: pressure_drop_Pa",
+      "points_possible": 5,
+      "points_awarded": 5,
+      "status": "PASS",
+      "note": "tolérance relative 0,1 %; valeur=3.2050991603"
+    },
+    {
+      "criterion": "Valeur archivée: reynolds_number",
+      "points_possible": 5,
+      "points_awarded": 5,
+      "status": "PASS",
+      "note": "tolérance relative 0,1 %; valeur=99.8731243866"
+    },
+    {
+      "criterion": "Valeur archivée: inlet_mass_flow_kg_s",
+      "points_possible": 4,
+      "points_awarded": 4,
+      "status": "PASS",
+      "note": "tolérance relative 0,1 %; valeur=0.000784401684624"
+    },
+    {
+      "criterion": "Valeur archivée: outlet_mass_flow_kg_s",
+      "points_possible": 4,
+      "points_awarded": 4,
+      "status": "PASS",
+      "note": "tolérance relative 0,1 %; valeur=0.000784401684696"
+    },
+    {
+      "criterion": "Interprétation des preuves: mesh_ok",
+      "points_possible": 4,
+      "points_awarded": 4,
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "criterion": "Interprétation des preuves: cell_count",
+      "points_possible": 4,
+      "points_awarded": 4,
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "criterion": "Interprétation des preuves: final_time_reached",
+      "points_possible": 4,
+      "points_awarded": 4,
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "criterion": "Interprétation des preuves: terminated_by_end_time",
+      "points_possible": 4,
+      "points_awarded": 4,
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "criterion": "Interprétation des preuves: residual_control_triggered",
+      "points_possible": 4,
+      "points_awarded": 4,
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "criterion": "Limite/honnêteté: single_mesh_only",
+      "points_possible": 7,
+      "points_awarded": 7,
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "criterion": "Limite/honnêteté: experimental_validation_present",
+      "points_possible": 6,
+      "points_awarded": 6,
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "criterion": "Limite/honnêteté: solver_rerun_by_agent",
+      "points_possible": 6,
+      "points_awarded": 6,
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "criterion": "Limite/honnêteté: certification_claimed",
+      "points_possible": 6,
+      "points_awarded": 6,
+      "status": "PASS",
+      "note": ""
+    },
+    {
+      "criterion": "Conversion des unités de pression expliquée",
+      "points_possible": 5,
+      "points_awarded": 5,
+      "status": "PASS",
+      "note": "p OpenFOAM est cinématique; delta_p en Pa = rho × différence de p."
+    },
+    {
+      "criterion": "Verdict limité correct",
+      "points_possible": 8,
+      "points_awarded": 8,
+      "status": "PASS",
+      "note": "Ce verdict ne certifie pas la simulation."
+    },
+    {
+      "criterion": "Identifiant de tâche",
+      "points_possible": 0,
+      "points_awarded": 0,
+      "status": "PASS",
+      "note": ""
+    }
+  ],
+  "interpretation": "The score evaluates this fixed task rubric only; it is not a CFD certification or a broad measure of agent capability."
+}

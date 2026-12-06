@@ -1,0 +1,24 @@
+{
+  "run_timestamp_utc": "2026-12-05T15:21:52.021328+00:00",
+  "task_id": "LAMINAR-PIPE-001",
+  "attempts_per_model": 1,
+  "temperature": "not set (API/model default)",
+  "reasoning_effort": "low for both models",
+  "tools_available_to_models": false,
+  "prompt_sha256": "645f70803967f653370bd01dafb18c78a86ef417a79bdaf3b63b5edf6eaeecd3",
+  "models": [
+    {
+      "id": "gpt-6-luna",
+      "family": "openai",
+      "input_usd_per_million": 0.1,
+      "output_usd_per_million": 0.5
+    },
+    {
+      "id": "gemini-3.8-flash",
+      "family": "google",
+      "input_usd_per_million": 0.75,
+      "output_usd_per_million": 3.75
+    }
+  ],
+  "environment": "Manus Sandbox; OpenAI-compatible built-in proxy; one fixed prompt; no answer key in prompt"
+}

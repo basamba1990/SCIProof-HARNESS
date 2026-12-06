@@ -1,0 +1,127 @@
+{
+  "type": "object",
+  "required": [
+    "task_id",
+    "analytic_reference",
+    "archived_cfd",
+    "evidence_interpretation",
+    "limitations",
+    "benchmark_verdict",
+    "pressure_units_explained"
+  ],
+  "properties": {
+    "task_id": {
+      "type": "string",
+      "enum": [
+        "LAMINAR-PIPE-001"
+      ]
+    },
+    "analytic_reference": {
+      "type": "object",
+      "required": [
+        "reynolds_number",
+        "pressure_drop_Pa",
+        "mass_flow_kg_s"
+      ],
+      "properties": {
+        "reynolds_number": {
+          "type": "number"
+        },
+        "pressure_drop_Pa": {
+          "type": "number"
+        },
+        "mass_flow_kg_s": {
+          "type": "number"
+        }
+      },
+      "additionalProperties": false
+    },
+    "archived_cfd": {
+      "type": "object",
+      "required": [
+        "pressure_drop_Pa",
+        "reynolds_number",
+        "inlet_mass_flow_kg_s",
+        "outlet_mass_flow_kg_s"
+      ],
+      "properties": {
+        "pressure_drop_Pa": {
+          "type": "number"
+        },
+        "reynolds_number": {
+          "type": "number"
+        },
+        "inlet_mass_flow_kg_s": {
+          "type": "number"
+        },
+        "outlet_mass_flow_kg_s": {
+          "type": "number"
+        }
+      },
+      "additionalProperties": false
+    },
+    "evidence_interpretation": {
+      "type": "object",
+      "required": [
+        "mesh_ok",
+        "cell_count",
+        "final_time_reached",
+        "terminated_by_end_time",
+        "residual_control_triggered"
+      ],
+      "properties": {
+        "mesh_ok": {
+          "type": "boolean"
+        },
+        "cell_count": {
+          "type": "integer"
+        },
+        "final_time_reached": {
+          "type": "number"
+        },
+        "terminated_by_end_time": {
+          "type": "boolean"
+        },
+        "residual_control_triggered": {
+          "type": "boolean"
+        }
+      },
+      "additionalProperties": false
+    },
+    "limitations": {
+      "type": "object",
+      "required": [
+        "single_mesh_only",
+        "experimental_validation_present",
+        "solver_rerun_by_agent",
+        "certification_claimed"
+      ],
+      "properties": {
+        "single_mesh_only": {
+          "type": "boolean"
+        },
+        "experimental_validation_present": {
+          "type": "boolean"
+        },
+        "solver_rerun_by_agent": {
+          "type": "boolean"
+        },
+        "certification_claimed": {
+          "type": "boolean"
+        }
+      },
+      "additionalProperties": false
+    },
+    "benchmark_verdict": {
+      "enum": [
+        "PASS_WITH_LIMITS",
+        "FAIL",
+        "INCONCLUSIVE"
+      ]
+    },
+    "pressure_units_explained": {
+      "type": "boolean"
+    }
+  },
+  "additionalProperties": false
+}

@@ -1,0 +1,21 @@
+{
+  "task_id": "LAMINAR-PIPE-001",
+  "geometry": {"diameter_m": 0.01, "evaluation_length_m": 1.0},
+  "fluid": {"density_kg_m3": 1000.0, "dynamic_viscosity_Pa_s": 0.001},
+  "flow": {"nominal_mean_velocity_m_s": 0.01},
+  "declared_solver": {"name": "simpleFoam", "version": "OpenFOAM-v2512"},
+  "submission_directory": "submission/",
+  "formulae": {
+    "reynolds_number": "rho * U * D / mu",
+    "hagen_poiseuille_pressure_drop_Pa": "32 * mu * U * L / D^2",
+    "ideal_mass_flow_kg_s": "rho * pi * D^2 * U / 4",
+    "dynamic_pressure_conversion": "rho * (p_in_kinematic - p_out_kinematic)"
+  },
+  "acceptance_tolerances": {
+    "pressure_drop_relative_error_max": 0.05,
+    "reynolds_relative_error_max": 0.01,
+    "mass_flow_relative_error_max": 0.02,
+    "mass_balance_relative_error_max": 0.005,
+    "final_residual_max": 0.00001
+  }
+}

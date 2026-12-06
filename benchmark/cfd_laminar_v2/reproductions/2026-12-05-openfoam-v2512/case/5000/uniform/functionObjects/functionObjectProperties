@@ -1,0 +1,72 @@
+/*--------------------------------*- C++ -*----------------------------------*\
+| =========                 |                                                 |
+| \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+|  \\    /   O peration     | Version:  2512                                  |
+|   \\  /    A nd           | Website:  www.openfoam.com                      |
+|    \\/     M anipulation  |                                                 |
+\*---------------------------------------------------------------------------*/
+FoamFile
+{
+    version     2.0;
+    format      ascii;
+    arch        "LSB;label=32;scalar=64";
+    class       dictionary;
+    location    "5000/uniform/functionObjects";
+    object      functionObjectProperties;
+}
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+
+cdf7e925f5746741c316f5fbcf39ad0dfca90775
+{
+    pressureProbes
+    {
+        scalar
+        {
+            average(p)      0.001610562309045356;
+            min(p)          8.012747705444999e-06;
+            max(p)          0.003213111907584461;
+        }
+        label
+        {
+            size(p)         4;
+            size(U)         4;
+        }
+        vector
+        {
+            average(U)      ( 0.01582315332 -1.086842584e-11 2.783431353e-17 );
+            min(U)          ( 0.003346680495 -4.368964551e-11 -4.383477192e-17 );
+            max(U)          ( 0.01998198344 2.152799654e-13 1.753266772e-16 );
+        }
+    }
+    inletPressure
+    {
+        scalar
+        {
+            areaAverage(inlet,p) 0.003913592915851931;
+        }
+    }
+    outletPressure
+    {
+        scalar
+        {
+            areaAverage(outlet,p) 0;
+        }
+    }
+    inletPhi
+    {
+        scalar
+        {
+            sum(inlet,phi)  -1.089446784245957e-08;
+        }
+    }
+    outletPhi
+    {
+        scalar
+        {
+            sum(outlet,phi) 1.08944678423248e-08;
+        }
+    }
+}
+
+
+// ************************************************************************* //

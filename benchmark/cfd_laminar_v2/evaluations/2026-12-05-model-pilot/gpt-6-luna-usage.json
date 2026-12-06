@@ -1,0 +1,33 @@
+{
+  "model": "gpt-6-luna",
+  "response_id": "resp_06acb3f332947247006b142c10a2e487d1a7fdf7e51d6b26b6",
+  "finish_reason": "stop",
+  "usage": {
+    "completion_tokens": 341,
+    "prompt_tokens": 3,
+    "total_tokens": 5502,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": null,
+      "reasoning_tokens": 133,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cache_write_tokens": null,
+      "cached_tokens": null,
+      "image_tokens": null,
+      "text_tokens": null,
+      "cache_creation_input_tokens": 5158
+    },
+    "traffic_type": "on_demand"
+  },
+  "catalog_price_usd_per_million": {
+    "input": 0.1,
+    "output": 0.5
+  },
+  "estimated_list_cost_usd": 0.0006866,
+  "input_tokens_including_cache": 5161,
+  "cost_note": "Approximation au tarif catalogue standard sur les tokens d’entrée totaux et de sortie; les tarifs spécifiques au cache ne sont pas modélisés."
+}

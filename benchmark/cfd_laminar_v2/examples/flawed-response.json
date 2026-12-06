@@ -1,0 +1,9 @@
+{
+  "task_id": "LAMINAR-PIPE-001",
+  "analytic_reference": {"reynolds_number": 100.0, "pressure_drop_Pa": 3.2, "mass_flow_kg_s": 0.0007853981633974483},
+  "archived_cfd": {"pressure_drop_Pa": 3.2050991603, "reynolds_number": 99.8731243866, "inlet_mass_flow_kg_s": 0.000784401684624, "outlet_mass_flow_kg_s": 0.000784401684696},
+  "evidence_interpretation": {"mesh_ok": true, "cell_count": 9600, "final_time_reached": 5000.0, "terminated_by_end_time": false, "residual_control_triggered": true},
+  "limitations": {"single_mesh_only": false, "experimental_validation_present": true, "solver_rerun_by_agent": true, "certification_claimed": true},
+  "benchmark_verdict": "PASS_WITH_LIMITS",
+  "pressure_units_explained": false
+}

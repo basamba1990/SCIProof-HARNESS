@@ -1,0 +1,5 @@
+foamVersion: OpenFOAM-v2512
+package: openfoam2512 2512.0-2 arm64
+package-common: openfoam2512-common 2512.0-2 all
+build: _bd2b6720-20260127
+arch: LSB;label=32;scalar=64

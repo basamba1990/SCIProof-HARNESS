@@ -1,0 +1,150 @@
+{
+  "case_id": "quantum-hybrid-pinn-laminar-pipe-archived-v1",
+  "checks": [
+    {
+      "detail": "schema_version = '1.0'; expected '1.0'",
+      "id": "schema-version",
+      "status": "PASS"
+    },
+    {
+      "detail": "case_id = 'laminar_pipe_v1'; expected 'laminar_pipe_v1'",
+      "id": "source-case-id",
+      "status": "PASS"
+    },
+    {
+      "detail": "geometry.diameter_m = 0.01; expected 0.01; relative error 0.0000%, limit 0.0001%",
+      "id": "diameter",
+      "status": "PASS"
+    },
+    {
+      "detail": "geometry.length_m = 1; expected 1; relative error 0.0000%, limit 0.0001%",
+      "id": "length",
+      "status": "PASS"
+    },
+    {
+      "detail": "fluid.density_kg_m3 = 1000; expected 1000; relative error 0.0000%, limit 0.0001%",
+      "id": "density",
+      "status": "PASS"
+    },
+    {
+      "detail": "fluid.dynamic_viscosity_Pa_s = 0.001; expected 0.001; relative error 0.0000%, limit 0.0001%",
+      "id": "viscosity",
+      "status": "PASS"
+    },
+    {
+      "detail": "flow.mean_velocity_m_s = 0.01; expected 0.01; relative error 0.0000%, limit 0.0001%",
+      "id": "nominal-velocity",
+      "status": "PASS"
+    },
+    {
+      "detail": "solver.name = 'simpleFoam'; expected 'simpleFoam'",
+      "id": "solver-name",
+      "status": "PASS"
+    },
+    {
+      "detail": "solver.version = 'OpenFOAM-v2512'; expected 'OpenFOAM-v2512'",
+      "id": "solver-version",
+      "status": "PASS"
+    },
+    {
+      "detail": "solver.converged = True; expected True",
+      "id": "reported-convergence-flag",
+      "status": "PASS"
+    },
+    {
+      "detail": "results.reynolds_number = 99.8731243866; expected 100; relative error 0.1269%, limit 1.0000%",
+      "id": "reynolds-vs-analytic",
+      "status": "PASS"
+    },
+    {
+      "detail": "results.pressure_drop_Pa = 3.2050991603; expected 3.2; relative error 0.1593%, limit 5.0000%",
+      "id": "pressure-vs-poiseuille",
+      "status": "PASS"
+    },
+    {
+      "detail": "results.inlet_mass_flow_kg_s = 0.000784401684624; expected 0.000785398163397; relative error 0.1269%, limit 2.0000%",
+      "id": "inlet-mass-flow-vs-analytic",
+      "status": "PASS"
+    },
+    {
+      "detail": "results.outlet_mass_flow_kg_s = 0.000784401684696; expected 0.000785398163397; relative error 0.1269%, limit 2.0000%",
+      "id": "outlet-mass-flow-vs-analytic",
+      "status": "PASS"
+    },
+    {
+      "detail": "relative difference 0.0000%; maximum 0.5000%",
+      "id": "mass-balance",
+      "status": "PASS"
+    },
+    {
+      "detail": "solver.final_residuals.p = 7.876124382e-11; maximum 1e-05",
+      "id": "pressure-residual",
+      "status": "PASS"
+    },
+    {
+      "detail": "solver.final_residuals.U = 4.418670899e-07; maximum 1e-05",
+      "id": "velocity-residual",
+      "status": "PASS"
+    },
+    {
+      "detail": "logs/blockMesh.log contains 'End'",
+      "id": "blockmesh-completed",
+      "status": "PASS"
+    },
+    {
+      "detail": "logs/checkMesh.log contains 'Mesh OK'",
+      "id": "mesh-quality-marker",
+      "status": "PASS"
+    },
+    {
+      "detail": "logs/checkMesh.log contains 'End'",
+      "id": "checkmesh-completed",
+      "status": "PASS"
+    },
+    {
+      "detail": "logs/simpleFoam.log contains 'Time = 5000'",
+      "id": "solver-final-time",
+      "status": "PASS"
+    },
+    {
+      "detail": "logs/simpleFoam.log contains 'End'",
+      "id": "solver-completed",
+      "status": "PASS"
+    },
+    {
+      "detail": "logs/postProcess.log contains 'End'",
+      "id": "postprocessing-completed",
+      "status": "PASS"
+    }
+  ],
+  "evidence_fingerprints": [
+    {
+      "path": "results.json",
+      "sha256": "28a669c1ccc41424dad0857175dd46dbda4b9a175f2022a821fc4c8244e8e743"
+    },
+    {
+      "path": "logs/blockMesh.log",
+      "sha256": "e48b7299d378cc870339823a38269844efd56b1292fcf68de0c6344a5510ae91"
+    },
+    {
+      "path": "logs/checkMesh.log",
+      "sha256": "3f8a0f4be71f5640d123af72206074fa7d38c15935710993de4ea0187940e50c"
+    },
+    {
+      "path": "logs/simpleFoam.log",
+      "sha256": "920899ee4e73be3ce01b501497aed869a79401831e8f9f5365cddf8ee6c7890c"
+    },
+    {
+      "path": "logs/postProcess.log",
+      "sha256": "fbae0209f1f3485189c96119c064f236d8992da91fef4616251e7aafe73ec4a8"
+    },
+    {
+      "path": "original-run-report.md",
+      "sha256": "3d6cee2bd61f244f7d5e81542dc44d41e3eb28b107c9dfad9a2d89533f590ca8"
+    }
+  ],
+  "interpretation": "PASS means declared checks passed for these files only; provenance is not authenticated and no solver was run.",
+  "manifest_sha256": "4764389761ba9d4c3f853a7c2659f230450e29b3c9b400b02d4b1e6b1264ac68",
+  "report_schema": "sciproof-report-0.1",
+  "status": "PASS"
+}

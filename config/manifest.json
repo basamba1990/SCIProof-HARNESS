@@ -1,0 +1,38 @@
+{
+  "manifest_schema": "sciproof-manifest-0.1",
+  "case_id": "quantum-hybrid-pinn-laminar-pipe-archived-v1",
+  "description": "Vérification déclarative de la synthèse et des journaux archivés du cas OpenFOAM de conduite laminaire. Ne relance pas le solveur.",
+  "result_file": "results.json",
+  "evidence_files": [
+    "logs/blockMesh.log",
+    "logs/checkMesh.log",
+    "logs/simpleFoam.log",
+    "logs/postProcess.log",
+    "original-run-report.md"
+  ],
+  "rules": [
+    {"id": "schema-version", "type": "string_equals", "path": "schema_version", "expected": "1.0"},
+    {"id": "source-case-id", "type": "string_equals", "path": "case_id", "expected": "laminar_pipe_v1"},
+    {"id": "diameter", "type": "numeric_close", "path": "geometry.diameter_m", "expected": 0.01, "rel_tol": 0.000001},
+    {"id": "length", "type": "numeric_close", "path": "geometry.length_m", "expected": 1.0, "rel_tol": 0.000001},
+    {"id": "density", "type": "numeric_close", "path": "fluid.density_kg_m3", "expected": 1000.0, "rel_tol": 0.000001},
+    {"id": "viscosity", "type": "numeric_close", "path": "fluid.dynamic_viscosity_Pa_s", "expected": 0.001, "rel_tol": 0.000001},
+    {"id": "nominal-velocity", "type": "numeric_close", "path": "flow.mean_velocity_m_s", "expected": 0.01, "rel_tol": 0.000001},
+    {"id": "solver-name", "type": "string_equals", "path": "solver.name", "expected": "simpleFoam"},
+    {"id": "solver-version", "type": "string_equals", "path": "solver.version", "expected": "OpenFOAM-v2512"},
+    {"id": "reported-convergence-flag", "type": "bool_equals", "path": "solver.converged", "expected": true},
+    {"id": "reynolds-vs-analytic", "type": "numeric_close", "path": "results.reynolds_number", "expected": 100.0, "rel_tol": 0.01},
+    {"id": "pressure-vs-poiseuille", "type": "numeric_close", "path": "results.pressure_drop_Pa", "expected": 3.2, "rel_tol": 0.05},
+    {"id": "inlet-mass-flow-vs-analytic", "type": "numeric_close", "path": "results.inlet_mass_flow_kg_s", "expected": 0.0007853981633974483, "rel_tol": 0.02},
+    {"id": "outlet-mass-flow-vs-analytic", "type": "numeric_close", "path": "results.outlet_mass_flow_kg_s", "expected": 0.0007853981633974483, "rel_tol": 0.02},
+    {"id": "mass-balance", "type": "pair_relative_delta_max", "path_a": "results.inlet_mass_flow_kg_s", "path_b": "results.outlet_mass_flow_kg_s", "maximum": 0.005},
+    {"id": "pressure-residual", "type": "numeric_max", "path": "solver.final_residuals.p", "maximum": 0.00001},
+    {"id": "velocity-residual", "type": "numeric_max", "path": "solver.final_residuals.U", "maximum": 0.00001},
+    {"id": "blockmesh-completed", "type": "file_contains", "file": "logs/blockMesh.log", "text": "End"},
+    {"id": "mesh-quality-marker", "type": "file_contains", "file": "logs/checkMesh.log", "text": "Mesh OK"},
+    {"id": "checkmesh-completed", "type": "file_contains", "file": "logs/checkMesh.log", "text": "End"},
+    {"id": "solver-final-time", "type": "file_contains", "file": "logs/simpleFoam.log", "text": "Time = 5000"},
+    {"id": "solver-completed", "type": "file_contains", "file": "logs/simpleFoam.log", "text": "End"},
+    {"id": "postprocessing-completed", "type": "file_contains", "file": "logs/postProcess.log", "text": "End"}
+  ]
+}

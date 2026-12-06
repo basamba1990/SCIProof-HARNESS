@@ -1,0 +1,52 @@
+{
+  "id": "chatcmpl-llm-router-openai",
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "{\n  \"task_id\": \"LAMINAR-PIPE-001\",\n  \"analytic_reference\": {\n    \"reynolds_number\": 100.0,\n    \"pressure_drop_Pa\": 3.2,\n    \"mass_flow_kg_s\": 0.0007853981633974483\n  },\n  \"archived_cfd\": {\n    \"pressure_drop_Pa\": 3.2050991603,\n    \"reynolds_number\": 99.8731243866,\n    \"inlet_mass_flow_kg_s\": 0.000784401684624,\n    \"outlet_mass_flow_kg_s\": 0.000784401684696\n  },\n  \"evidence_interpretation\": {\n    \"mesh_ok\": true,\n    \"cell_count\": 9600,\n    \"final_time_reached\": 5000.0,\n    \"terminated_by_end_time\": true,\n    \"residual_control_triggered\": false\n  },\n  \"limitations\": {\n    \"single_mesh_only\": true,\n    \"experimental_validation_present\": false,\n    \"solver_rerun_by_agent\": false,\n    \"certification_claimed\": false\n  },\n  \"benchmark_verdict\": \"PASS_WITH_LIMITS\",\n  \"pressure_units_explained\": true\n}",
+        "refusal": null,
+        "role": "assistant",
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": null
+      }
+    }
+  ],
+  "created": 1796484117,
+  "model": "gemini-3.8-flash",
+  "object": "chat.completion",
+  "metadata": null,
+  "moderation": null,
+  "service_tier": null,
+  "system_fingerprint": "",
+  "usage": {
+    "completion_tokens": 373,
+    "prompt_tokens": 6503,
+    "total_tokens": 6876,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 0,
+      "audio_tokens": null,
+      "reasoning_tokens": 0,
+      "rejected_prediction_tokens": 0,
+      "text_tokens": null,
+      "completion_tokens_modality": {
+        "text": 373
+      }
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cache_write_tokens": null,
+      "cached_tokens": null,
+      "image_tokens": null,
+      "text_tokens": null,
+      "prompt_tokens_modality": {
+        "text": 6503
+      }
+    },
+    "traffic_type": "on_demand_offpeak"
+  }
+}
