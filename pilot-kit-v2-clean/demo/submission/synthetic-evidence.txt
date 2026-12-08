@@ -1,0 +1,2 @@
+SYNTHETIC FIXTURE — texte créé uniquement pour tester le contrôle file_contains.
+Ce fichier n'est pas un journal CFD, une sortie de solveur ou une preuve de provenance.
