@@ -1,0 +1,26 @@
+{
+  "schema_version": "synthetic-heat-1.0",
+  "case_id": "synthetic-heat-1d-steady-v1",
+  "synthetic": true,
+  "units": {
+    "position": "m",
+    "temperature": "K",
+    "conductivity": "W/(m·K)",
+    "volumetric_source": "W/m³"
+  },
+  "parameters": {
+    "length_m": 1,
+    "conductivity_W_mK": 2,
+    "source_W_m3": 100,
+    "temperature_left_K": 300,
+    "temperature_right_K": 300
+  },
+  "values": {
+    "x0": {"position_m": 0, "temperature_K": 300},
+    "xL4": {"position_m": 0.25, "temperature_K": 304.6875},
+    "xL2": {"position_m": 0.5, "temperature_K": 306.25},
+    "x3L4": {"position_m": 0.75, "temperature_K": 304.6875},
+    "xL": {"position_m": 1, "temperature_K": 300}
+  },
+  "results": {"synthetic_validation_metric": 2}
+}

@@ -20,7 +20,7 @@ La tendance qui motive l’idée est l’évaluation d’agents sur des tâches 
 
 Le prototype Python local comprend un CLI, un manifeste JSON, des vérifications numériques simples, une vérification de marqueurs dans les fichiers, des empreintes SHA-256 et les statuts `PASS`, `FAIL`, `INCONCLUSIVE`. Il ne lance ni OpenFOAM, ni code fourni par un agent. Il n’a pas de comptes utilisateurs, d’API hébergée, de base de données ou de tableau de bord.
 
-La suite actuelle compte neuf tests `unittest` réussis dans l’environnement documenté. Cela vérifie des comportements ciblés du prototype; ce n’est ni un audit de sécurité, ni une couverture exhaustive.
+La suite du dépôt compte 31 tests `unittest` réussis sous Python 3.12.3. Le paquet externe réduit fournit 27 tests ciblés, sans les fixtures CFD. Ces résultats ne constituent ni un audit de sécurité, ni une couverture exhaustive.
 
 La démo CFD reprend une conduite laminaire OpenFOAM v2512 archivée. Une relance du cas a reproduit la perte de pression et les autres mesures à l’arrondi près. La build v2512 relancée diffère de celle de l’exécution archivée. Il n’y a qu’un seul maillage et aucune comparaison expérimentale. Cette preuve concerne ce cas seulement; elle n’est pas une validation générale de la CFD.
 
@@ -60,7 +60,7 @@ PYTHONPATH=src python3 -m sciproof.cli verify \
 PYTHONPATH=src python3 -m unittest discover -s tests -p 'test*.py' -v
 ```
 
-La première commande vérifie la soumission archivée selon les règles du manifeste. La seconde exécute les neuf tests actuels. Pour les résultats de modèles et les traces OpenFOAM, consulter les liens du rapport CFD. Les commandes ci-dessus vérifient le prototype; elles ne transforment pas la démo en produit certifié.
+La première commande vérifie la soumission archivée selon les règles du manifeste. La seconde exécute les 31 tests actuels du dépôt. Pour les résultats de modèles et les traces OpenFOAM, consulter les liens du rapport CFD. Les commandes ci-dessus vérifient le prototype; elles ne transforment pas la démo en produit certifié.
 
 ## 5. Travaux bloquants avant un pilote partenaire
 
